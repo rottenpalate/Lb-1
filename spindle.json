@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0",
+  "name": "Lorebook Quick Search",
+  "identifier": "lorebook_quick_search",
+  "author": "rottenpalate",
+  "github": "https://github.com/rottenpalate/lb-1",
+  "homepage": "https://github.com/rottenpalate/lb-1",
+  "description": "Keeps Lorebook search sticky, remembers your last search query, prevents long names from truncating, and adds a mobile-friendly Quick Search bottom sheet.",
+  "permissions": [],
+  "entry_frontend": "dist/frontend.js"
+}
